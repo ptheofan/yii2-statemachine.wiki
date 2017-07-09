@@ -21,10 +21,20 @@ First steps in a glance
 1. Configure your StateMachine application component. (or as many as you need)
 1. Install the behaviour in your your model
 1. Example
+1. Timeouts (cli)
 
-Install using composer (command line)
+Installation
+------------
+
+### Recommended via composer### 
 ```bash
 composer require ptheofan/yii2-statemachine
+```
+
+### StateMachine Database Tables (Migrations)
+This will create 2 tables `sm_journal` and `sm_timeout`. They will be used automatically by the StateMachines. If you need to modify them you need to extend the existing implementations and instruct your StateMachines to use them by adjusting the configuration of `$modelJournal` and `$modelTimeout`
+```bash
+./yii migrate --migrationPath='@vendor/ptheofan/yii2-statemachine/migrations/'
 ```
 
 ## Example
@@ -123,3 +133,20 @@ Finally the configuration of the state machine is ready! Here's a simple example
   $tx->commit();
 ```
 
+### 5. Timeouts (cli)
+Add the following to your configuration (console/config/main.php configuration if using Advanced Template)
+```php
+    'controllerMap' => [
+         'sm' => [
+            'class' => 'ptheofan\statemachine\console\StateMachineController',
+        ],
+     ],
+```
+and call it in the command line using the following
+```bash
+./yii sm/timeouts
+```
+I recommend scheduling crontab to run `./yii sm/timeouts` every minute. Do not worry for performance. Timeouts command is very lightweight. As with all cronjobs, make sure you keep logs so can double check all work fine in the long run.
+```crontab
+* * * * * /usr/bin/php path/to/yii sm/timeouts
+```
