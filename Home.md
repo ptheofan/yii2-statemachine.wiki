@@ -1,11 +1,26 @@
 # yii2-statemachine
 State Machine for modern Web Apps for the Yii2 framework
 
-First steps
+Features
+--------
+1. Stateful model attributes with persistence
+1. Reusable transition commands (command pattern)
+1. Transition Journal so you can always tell who did what and when
+1. StateTimeouts - Automatic transitions based on timeouts
+1. Support for RBAC systems - Define who can see and trigger an event
+1. Visual Representation of your StateMachine
+1. Simple and powerful StateMachine definition via XML
+
+Who should use it?
+------------------
+This FSM best serves medium to Enterprise level codebases where the databases and business logic can become so complicated that an FSM is a necessity to maintain healthy levels of sanity. However this shouldn't discourage smaller projects with desire to grow fast or have a fancy FSM.
+
+First steps in a glance
+-----------------------
 1. Install with composer
-2. Configure your StateMachine application component. (or as many as you need)
-3. Install the behaviour in your your model
-4. Example
+1. Configure your StateMachine application component. (or as many as you need)
+1. Install the behaviour in your your model
+1. Example
 
 Install using composer (command line)
 ```bash
