@@ -135,7 +135,7 @@ Finally the configuration of the state machine is ready! Here's a simple example
 ```
 
 ### 5. Timeouts (cli)
-Add the following to your configuration (if using Advanced Template that would be at `console/config/main.php configuration`)
+Add the following to your configuration (if using Advanced Template that would be at `console/config/main.php`)
 ```php
     'controllerMap' => [
          'sm' => [
