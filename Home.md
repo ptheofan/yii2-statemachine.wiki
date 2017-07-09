@@ -95,7 +95,7 @@ StateMachine class for details.
 ```
 
 
-###4 Ready to use
+### 4 Ready to use
 Finally the configuration of the state machine is ready! Here's a simple example with some cases
 
 ```php
