@@ -10,10 +10,11 @@ Features
 1. Support for RBAC systems - Define who can see and trigger an event
 1. Visual Representation of your StateMachine
 1. Simple and powerful StateMachine definition via XML
+1. Sequenced perplexed State Machines per model
 
 Who should use it?
 ------------------
-This FSM best serves medium to Enterprise level codebases where the databases and business logic can become so complicated that an FSM is a necessity to maintain healthy levels of sanity. However this shouldn't discourage smaller projects with desire to grow fast or have a fancy FSM.
+This FSM best serves medium to Enterprise level codebases where the databases and business logic can become so complicated that FSMs are a necessity to maintain healthy levels of sanity. However this shouldn't discourage smaller projects with desire to grow fast or have a fancy FSM.
 
 First steps in a glance
 -----------------------
