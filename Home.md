@@ -17,11 +17,12 @@ This FSM best serves medium to Enterprise level codebases where the databases an
 
 First steps in a glance
 -----------------------
-1. Installation and migrations
-1. Configure your StateMachine application component. (or as many as you need)
-1. Install the behaviour in your your model
-1. Example
-1. Timeouts (cli)
+1. [Installation and migrations](https://github.com/ptheofan/yii2-statemachine/wiki#installation)
+1. [Configure your StateMachine application component. (or as many as you need)](https://github.com/ptheofan/yii2-statemachine/wiki#1-create-the-state-machine-component-configuration)
+1. [Install the behaviour in your your model](https://github.com/ptheofan/yii2-statemachine/wiki#2-add-the-behavior-to-your-model)
+1. [Support for User Roles](https://github.com/ptheofan/yii2-statemachine/wiki#3-roles-based-schema)
+1. [Using our FSM](https://github.com/ptheofan/yii2-statemachine/wiki#4-ready-to-use)
+1. [Timeouts (cli - cronjob)](https://github.com/ptheofan/yii2-statemachine/wiki#5-timeouts-cli)
 
 Installation
 ------------
