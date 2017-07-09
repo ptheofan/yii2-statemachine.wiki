@@ -17,7 +17,7 @@ This FSM best serves medium to Enterprise level codebases where the databases an
 
 First steps in a glance
 -----------------------
-1. Install with composer
+1. Installation and migrations
 1. Configure your StateMachine application component. (or as many as you need)
 1. Install the behaviour in your your model
 1. Example
@@ -26,7 +26,7 @@ First steps in a glance
 Installation
 ------------
 
-### Recommended via composer### 
+### Recommended via composer
 ```bash
 composer require ptheofan/yii2-statemachine
 ```
