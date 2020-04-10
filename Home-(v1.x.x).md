@@ -1,9 +1,9 @@
 # yii2-statemachine
 
+A modern State Machine for the Yii2 framework
+
 # Version Compatibility
 This documentation applies to version v1.x.x
-
-State Machine for modern Web Apps for the Yii2 framework
 
 Features
 --------
