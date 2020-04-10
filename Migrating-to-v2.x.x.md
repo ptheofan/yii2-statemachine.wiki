@@ -1,6 +1,6 @@
-### Changes
+### Braking Changes
 
-1. **[new]** Conditional transitions (strategy)
+1. **[new]** Roles Based Access has been replaced with Conditional transitions (strategy)
 
 
 ### 3. Conditional transitions.
