@@ -3,7 +3,7 @@
 1. **Roles Based Access** has been replaced with Conditional transitions (strategy)
 
 
-### 3. Conditional transitions.
+### Conditional transitions.
 One of the things that changed is the roles based schema. In version 2 we can have conditional transitions. This means you can now employ your custom logic to determine if a possible transition is valid for the current context. 
 
 A typical example would be employing RBAC permissions over account management. To keep things simple, let's take the following example. 
