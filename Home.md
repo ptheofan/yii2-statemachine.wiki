@@ -18,13 +18,13 @@ Features
 
 Who should use it?
 ------------------
-This FSM best serves medium to Enterprise level codebases where the databases and business logic can become so complicated that FSMs are a necessity to maintain healthy levels of sanity. However this shouldn't discourage smaller projects with desire to grow fast or have a fancy FSM.
+This FSM best serves medium to Enterprise level codebases where the databases and business logic can become so complicated that FSMs are a necessity to maintain healthy levels of sanity. However, this shouldn't discourage smaller projects with a desire to grow fast or have a fancy FSM.
 
 First steps in a glance
 -----------------------
 1. [Installation and migrations](https://github.com/ptheofan/yii2-statemachine/wiki#installation)
 1. [Configure your StateMachine application component. (or as many as you need)](https://github.com/ptheofan/yii2-statemachine/wiki#1-create-the-state-machine-component-configuration)
-1. [Install the behaviour in your your model](https://github.com/ptheofan/yii2-statemachine/wiki#2-add-the-behavior-to-your-model)
+1. [Install the behaviour in your model](https://github.com/ptheofan/yii2-statemachine/wiki#2-add-the-behavior-to-your-model)
 1. [Support for User Roles](https://github.com/ptheofan/yii2-statemachine/wiki#3-roles-based-schema)
 1. [Using our FSM](https://github.com/ptheofan/yii2-statemachine/wiki#4-ready-to-use)
 1. [Timeouts (cli - cronjob)](https://github.com/ptheofan/yii2-statemachine/wiki#5-timeouts-cli)
@@ -79,6 +79,7 @@ controlled by state machines in the same class you have to add the behavior mult
 
 
 ### 3. Roles Based schema.
+For v2.x.x [READ HERE](https://github.com/ptheofan/yii2-statemachine/wiki/Migrating-to-v2.x.x)
 In this scenario we are also using roles. Roles are simple strings declared in the xml file for each action (optional). Since most
 commonly you will be needing roles, let's add a function in the User model that will inform the state machine of the current user's role.
 The name, the function, even when the function is can be adjusted from the StateMachine configuration (config section). See the
